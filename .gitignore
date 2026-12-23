@@ -1,0 +1,4 @@
+tasks/UI_migration/logs/*
+tasks/ProjectRefactor/logs/*
+tasks/ProjectRefactor/state/*
+tasks/*
